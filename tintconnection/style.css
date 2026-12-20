@@ -22,7 +22,7 @@ h1,h2,h3,p,dl,dd{margin:0}
 .brand svg{height:.75em;width:2.05em;color:var(--accent);transform:skewX(5deg)}
 .header nav{display:flex;gap:clamp(26px,3.35vw,72px);align-items:center}
 .header nav a{font-size:clamp(1rem,1.16vw,1.25rem);font-weight:700;letter-spacing:-.025em;transition:color .2s;padding-block:12px}
-.menu{display:none}
+.menu,.header .header-book{display:none}
 .btn,.link{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;font-weight:700;text-align:center;white-space:nowrap;letter-spacing:-.035em;transition:background-color .24s,color .24s,box-shadow .24s,transform .24s;min-height:46px}
 .btn{padding:.93em 1.45em;font-size:clamp(1.05rem,1.36vw,1.45rem);border-radius:4px}
 .btn-accent{background:var(--accent);color:#07090a}
@@ -112,7 +112,9 @@ dl div{display:flex;gap:1rem;justify-content:space-between;padding:.55em 0;borde
 }
 @media(max-width:1100px){
  .hero-art img{object-position:18% center}
- .header nav{gap:2.5vw}
+ .header nav{gap:2.1vw}
+ .header nav a{white-space:nowrap}
+ .header-square{padding-inline:1em}
  .film-grid{grid-template-columns:34% 33% 33%}
  .window{margin-bottom:1rem}
  .visit-grid{gap:5vw;grid-template-columns:1fr 1fr}
@@ -125,6 +127,8 @@ dl div{display:flex;gap:1rem;justify-content:space-between;padding:.55em 0;borde
 @media(max-width:870px){
  :root{--head:72px;--side:5vw}
  .header{gap:18px}
+ .header-square{display:none}
+ .header .header-book{display:inline-flex}
  .header-book{margin-left:auto;font-size:.95rem;min-height:42px;padding:.72em 1.08em}
  .menu{width:44px;height:44px;margin-right:-9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
  .menu span{height:2px;width:24px;background:#fff;transition:transform .2s}
@@ -216,11 +220,11 @@ dl div{display:flex;gap:1rem;justify-content:space-between;padding:.55em 0;borde
  .hero{height:calc(395px + 63vw)}
  .hero-art img{width:146%;left:-46%}
 }
-@media(max-width:435px){.header-book span{display:none}.header-book{padding:.72em .98em}.header .menu{flex-shrink:0}}
+@media(max-width:435px){.header-book{padding:.72em .98em}.header .menu{flex-shrink:0}}
 @media(max-width:365px){
  :root{--side:5vw}
  .brand{font-size:.89rem;gap:.3em}
- .header-book{font-size:.8rem;padding:.66em .84em}
+ .header-book{font-size:.8rem;padding:.66em .68em}
  .header{gap:5px}
  .menu{width:34px}
  .hero{height:calc(335px + 68vw)}
