@@ -8,7 +8,7 @@ function menu(open) {
 toggle.addEventListener('click', e=>{
   const open=!nav.classList.contains('shown');
   menu(open);
-  if(open && e.detail===0) nav.querySelector('a').focus();
+  if(open && e.detail===0) nav.querySelector('a,button').focus();
 });
 document.addEventListener('focusin', e=>{
   if(!toggle.contains(e.target) && !nav.contains(e.target)) menu(false);
@@ -26,12 +26,14 @@ function draw() {
   const value=Number(range.value);
   figure.style.setProperty('--pos',value+'%');
   range.setAttribute('aria-valuetext',value+'% before, '+(100-value)+'% after');
-  stage.classList.toggle('only-after',value<23);
-  stage.classList.toggle('only-before',value>77);
+  const edge=Math.min(42,Math.ceil(100*98/stage.clientWidth));
+  stage.classList.toggle('only-after',value<edge);
+  stage.classList.toggle('only-before',value>100-edge);
   stage.classList.toggle('at-start',value===0);
   stage.classList.toggle('at-end',value===100);
 }
 range.addEventListener('input',draw);
+window.addEventListener('resize',draw);
 draw();
 // Keep the thumb under the pointer even near the edges on mobile.
 let dragging=false, originX, originY;
@@ -60,18 +62,23 @@ range.addEventListener('pointerup',e=>{
   range.releasePointerCapture(e.pointerId); dragging=false;
 });
 range.addEventListener('pointercancel',()=>dragging=false);
-const modal=one('#viewer'), expand=one('.expand'), holder=one('.photo-holder');
-expand.addEventListener('click',()=>{
-  holder.style.minHeight=holder.offsetHeight+'px';
-  one('.enlarged').append(figure);
-  modal.showModal(); range.focus({preventScroll:true});
+const modal=one('#viewer');
+let opener;
+document.querySelectorAll('[data-photos]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    opener=button.closest('nav') && nav.classList.contains('shown') ? toggle : button;
+    menu(false);
+    modal.showModal();
+    modal.scrollTop=0;
+  });
 });
 one('.dismiss').addEventListener('click',()=>modal.close());
-modal.addEventListener('click',e=>{if(e.target===modal) modal.close();});
-modal.addEventListener('close',()=>{
-  holder.append(figure);holder.style.minHeight='';
-  expand.focus({preventScroll:true});
+modal.addEventListener('click',e=>{
+  if(e.target!==modal)return;
+  const b=modal.getBoundingClientRect();
+  if(e.clientX<b.left || e.clientX>b.right || e.clientY<b.top || e.clientY>b.bottom)modal.close();
 });
+modal.addEventListener('close',()=>opener?.focus({preventScroll:true}));
 
 const form=one('#vehicle'), prepared=one('#prepared'), message=one('#message');
 const copy=one('#copy'), copyText=copy.querySelector('span');
