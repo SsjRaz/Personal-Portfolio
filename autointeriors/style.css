@@ -53,13 +53,18 @@ h1{font-size:clamp(2.7rem,4.5vw,3.8rem);letter-spacing:-.056em;line-height:1.065
 .phone-link{display:inline-flex;min-height:2.8rem}
 .phone-link:hover,.instructions a,.questions a,footer p a{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
 .comparison{width:min(100%,25.75rem);min-width:0;justify-self:center;position:relative;isolation:isolate;user-select:none;-webkit-user-select:none}
-.stage{position:relative;aspect-ratio:246/286;overflow:hidden;isolation:isolate;border-radius:.45rem;background:var(--wash);touch-action:pan-y}
+.stage{position:relative;aspect-ratio:550/640;overflow:hidden;isolation:isolate;border-radius:.45rem;background:var(--wash);touch-action:pan-y}
 .stage img,.reveal,.stage input{position:absolute;inset:0;width:100%;height:100%;display:block;padding:0;margin:0;border:0;pointer-events:none}
-/* Two windows into the shop's unmodified 553 x 551 photo. Match the opening
-   and mounting slots in the right frame to the left. Use one scale at every width. */
-.stage img{inset:auto;top:calc(-12000% / 286);left:calc(-2100% / 246);width:calc(55300% / 246);height:auto;max-width:none;transform-origin:0 0}
+/* Fixed frames from a 1672 x 941 pair. Scale, rotate and position the two
+   views using the visor edge and console. Only the clip changes during a drag. */
+.stage img{inset:0 auto auto 0;width:calc(167200% / 550);height:auto;max-width:none;transform-origin:0 0}
+.original{transform:translate(1.86253%,-49.32343%) matrix(.9743701,.2249511,-.2654422,1.1497567,0,0)}
 .reveal{clip-path:inset(0 0 0 var(--pos))}
-.reveal img{transform:translate(calc(-25090% / 553),calc(-1900% / 551)) matrix(.942428,.06308,.008958,1.110714,0,0)}
+.reveal>img{transform:translate(-57.21795%,2.10154%) matrix(.8809321,-.1402364,.1942932,1.0493207,0,0)}
+/* The visor and console sit on different planes. Project the lower edge
+   of the same after photo separately to account for the camera tilt. */
+.console{position:absolute;inset:0;pointer-events:none;--offset:linear-gradient(195.365deg,transparent 65.9%,black 67.9%);-webkit-mask-image:var(--offset);mask-image:var(--offset)}
+.console img{transform:translate(-59.16375%,15.51011%) matrix(.8667736,-.0628276,.2836304,.7006586,0,0)}
 .stage input{pointer-events:auto;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:3}
 .stage:has(:focus-visible){outline:3px solid #2863a7;outline-offset:5px}
 .badge{position:absolute;top:1rem;padding:.38rem .78rem;color:white;font-size:.87rem;font-weight:700;border-radius:.2rem;background:#17212dce;pointer-events:none}
@@ -73,13 +78,14 @@ figcaption{display:flex;align-items:center;justify-content:space-between;gap:.5r
 .expand{gap:.5rem;min-height:2.75rem;color:var(--ink);font-weight:700}
 .expand .ico{width:1.02rem;height:1.02rem}
 html:has(dialog[open]){overflow:hidden}
-dialog{padding:0 1.5rem 1.2rem;border:0;background:white;color:var(--ink);width:min(95vw,69rem,150dvh);max-width:none;max-height:94dvh;border-radius:.5rem;overscroll-behavior:contain}
+dialog{padding:0 1.5rem 1.2rem;border:0;background:white;color:var(--ink);width:min(95vw,59rem,150dvh);max-width:none;max-height:94dvh;border-radius:.5rem;overscroll-behavior:contain}
 dialog::backdrop{background:#0d141ddb}
 .viewer-top{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;background:white;padding:.75rem 0;z-index:1}
 .viewer-top h2{font-size:1.45rem}
 .dismiss{height:2.75rem;width:2.75rem;margin-right:-.4rem}.dismiss .ico{width:1.6rem;height:1.6rem}
-.photos{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.photos img{width:100%;aspect-ratio:1;object-fit:contain}
+.photos{display:grid;grid-template-columns:1.12fr .88fr;gap:1.5rem;align-items:center}
+.photos img{width:100%;max-width:100%;aspect-ratio:1;object-fit:scale-down}
+.photos figure:first-child img{aspect-ratio:477/356;object-fit:contain;max-width:477px;margin:auto}
 .photos figcaption{justify-content:center;padding-top:.75rem}
 .section{padding-block:clamp(3rem,6.2vw,5.4rem)}
 .quote{background:var(--wash);border-block:1px solid #e8ebec}
@@ -148,7 +154,7 @@ footer p{color:var(--muted);font-size:.875rem;padding:1.35rem 0 1.6rem;border-to
  .actions{margin-top:1rem;gap:1.25rem}
  .comparison{width:100%;max-width:25rem}
  .badge{top:.78rem}.before{left:.78rem}.after{right:.78rem}
- .stage{aspect-ratio:246 / 253}.stage img{top:calc(-16100% / 253)}
+ .stage{aspect-ratio:550/570}.stage img{top:calc(-3500% / 570)}.console{--offset:linear-gradient(195.365deg,transparent 67.5%,black 69.7%)}
  .expand{gap:.38rem}
  .photos{grid-template-columns:1fr}
  dialog{padding-inline:1rem;width:min(95vw,35rem)}
