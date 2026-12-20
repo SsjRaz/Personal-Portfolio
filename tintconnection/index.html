@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="theme-color" content="#09090a">
+  <title>Tint Connection — Columbus, OH · Website demo</title>
+  <meta name="description" content="A homepage demo for Tint Connection in Columbus, Ohio. Compare standard and ceramic window films, try different shades and find the shop.">
+  <meta property="og:title" content="Tint Connection · Homepage concept">
+  <meta property="og:description" content="Preview tint shades on a car and compare standard and ceramic films. A website demo by Sheraz Ahmed.">
+  <meta property="og:image" content="https://www.sheraz-ahmed.com/tintconnection/assets/hero.webp">
+  <link rel="icon" type="image/svg+xml" href="/tintconnection/assets/icon.svg">
+  <link rel="preload" as="font" href="/tintconnection/assets/inter-700Bold.woff" type="font/woff" crossorigin>
+  <link rel="preload" as="image" href="/tintconnection/assets/hero.webp">
+  <link rel="stylesheet" href="/tintconnection/style.css">
+  <script src="/tintconnection/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg aria-hidden="true" width="0" height="0" class="defs">
+    <defs>
+      <symbol id="slashes" viewBox="0 0 80 29">
+        <path d="M0 29 16 0h18L18 29zm23 0L39 0h18L41 29zm23 0L62 0h18L64 29z" fill="currentColor"/>
+      </symbol>
+      <symbol id="glass" viewBox="0 0 103 59">
+        <path d="M3 54C25 22 41 10 73 6l23-2-11 50H3Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+        <path d="m53 31 12-13M53 40l19-21" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div class="mast" id="top">
+    <header class="header wrap">
+      <a class="brand" href="#top" aria-label="Tint Connection home"><svg aria-hidden="true"><use href="#slashes"/></svg>Tint Connection</a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#films">Services</a><a href="#preview">Tint preview</a><a href="#visit">Visit us</a>
+      </nav>
+      <a href="https://square.site/book/LGAAQNK380FK7/tint-connection-columbus-oh" target="_blank" rel="noopener noreferrer" class="btn btn-outline header-book" aria-label="Book on Square">Book<span>&nbsp;on Square</span></a>
+      <button class="menu" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-art"><img fetchpriority="high" src="/tintconnection/assets/hero.webp" width="1860" height="846" alt="Silver sports coupe with dark tinted windows"></div>
+        <div class="wrap intro">
+          <p class="kicker">Columbus, OH</p>
+          <h1 id="title">Automotive<br>window tint<span>.</span></h1>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#preview">Preview shades</a>
+            <a class="link" href="#films">Compare films</a>
+          </div>
+        </div>
+      </section>
+      <section id="films" aria-labelledby="filmTitle" class="films">
+        <div class="wrap film-grid">
+          <div class="film-title">
+            <h2 id="filmTitle">Choose your<br> film.</h2>
+            <p>Both films offer 99% UV rejection and a lifetime film warranty. Exclusions apply.</p>
+          </div>
+          <article>
+            <svg class="window" aria-hidden="true" viewBox="0 0 120 68"><use href="#glass" x="0" y="7" width="103" height="59"/></svg>
+            <h3>Standard tint</h3>
+            <p>Color-stable film for a classic tinted look. Choose from seven shades, including 50%.</p>
+            <a class="link" data-show-film="standard" href="#preview">Try standard</a>
+          </article>
+          <article>
+            <svg class="window" aria-hidden="true" viewBox="0 0 120 68"><path d="M16 47C38 15 54 6 87 4l25-1-11 50h-8" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" fill="none"/><use href="#glass" x="0" y="7" width="103" height="59"/></svg>
+            <h3>Ceramic tint</h3>
+            <p>Ceramic film for added heat control, even in lighter shades. Available in seven shades, including 55%.</p>
+            <a class="link" data-show-film="ceramic" href="#preview">Try ceramic</a>
+          </article>
+        </div>
+      </section>
+      <section id="preview" aria-labelledby="previewTitle" class="preview">
+        <div class="wrap">
+          <div class="preview-heading">
+            <h2 id="previewTitle">Find your shade<span>.</span></h2>
+            <div class="switch" role="group" aria-label="Film type">
+              <button type="button" data-film="standard" aria-pressed="true">Standard</button>
+              <button type="button" data-film="ceramic" aria-pressed="false">Ceramic</button>
+            </div>
+          </div>
+          <p class="preview-help">Choose how much visible light passes through the film. Lower percentages look darker.</p>
+          <div class="stage">
+            <div class="result" aria-live="polite" aria-atomic="true"><strong id="percent">35%</strong><span id="filmName">Standard film</span></div>
+            <button class="compare-control" type="button" id="toggle" aria-pressed="false">
+              <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 0 0 16z" fill="currentColor" stroke="none"/></svg>
+              <span>See original</span>
+            </button>
+            <div class="car">
+              <img loading="lazy" decoding="async" src="/tintconnection/assets/shade.webp" width="1774" height="887" alt="Side view of a silver sedan for the window film simulation">
+              <svg viewBox="0 0 1774 887" aria-hidden="true" class="mask">
+                <defs>
+                  <linearGradient id="glassColor" x1=".44" y1="0" x2=".53" y2="1">
+                    <stop offset="0" stop-color="#151923"/><stop offset=".45" stop-color="#080b11"/><stop offset="1" stop-color="#02050b"/>
+                  </linearGradient>
+                </defs>
+                <g id="tint" fill="url(#glassColor)" opacity=".69">
+                  <path d="M378 325 Q382 312 418 295 Q460 273 553 254 L488 362 Q441 358 400 349 Q382 344 378 325Z"/>
+                  <path d="M499 363 L566 251 Q659 233 773 233 L785 373 536 369Z"/>
+                  <path d="M820 233 Q929 235 1009 268 Q1070 294 1120 328 Q1098 331 1093 341 Q1084 349 1088 373 L1083 381 860 376Z"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="shades" role="group" aria-label="Visible light transmission">
+            <button type="button" aria-pressed="false" data-vlt="70">70%</button>
+            <button type="button" aria-pressed="false" data-vlt="50" id="varies">50%</button>
+            <button type="button" aria-pressed="true" data-vlt="35">35%</button>
+            <button type="button" aria-pressed="false" data-vlt="30">30%</button>
+            <button type="button" aria-pressed="false" data-vlt="20">20%</button>
+            <button type="button" aria-pressed="false" data-vlt="15">15%</button>
+            <button type="button" aria-pressed="false" data-vlt="5">5%</button>
+          </div>
+          <div class="fine-row">
+            <p>Visual approximation only. Factory glass and lighting affect the result. Ask the shop which shades fit your vehicle and local rules.</p>
+            <a href="tel:+16147497999" class="link">Call for a quote</a>
+          </div>
+          <noscript>Enable JavaScript to preview film shades on the car.</noscript>
+        </div>
+      </section>
+      <section class="booking" id="booking" aria-labelledby="bookTitle">
+        <div class="wrap book-grid">
+          <div>
+            <h2 id="bookTitle">Plan your visit.</h2>
+            <p>Have your vehicle’s year, make and model ready. Pricing varies by vehicle and service.</p>
+            <a class="btn btn-dark" href="https://square.site/book/LGAAQNK380FK7/tint-connection-columbus-oh" target="_blank" rel="noopener noreferrer">Book on Square</a>
+          </div>
+          <div class="services">
+            <details open><summary><span>Side &amp; rear windows</span><small>3 hr</small></summary><p>Standard or ceramic film on all side windows and the rear glass. The front windshield is separate.</p></details>
+            <details><summary><span>Two front windows</span><small>1 hr 15 min</small></summary><p>Choose standard or ceramic film for the driver and passenger door windows.</p></details>
+            <details><summary><span>Windshield strip</span><small>40 min</small></summary><p>A tinted visor strip across the top of the front windshield. Ask the shop about available sizes.</p></details>
+            <details><summary><span>Single window</span><small>45 min</small></summary><p>Replace the film on one window. Bring the vehicle in to compare shades with the existing tint.</p></details>
+            <details><summary><span>Tint removal</span><small>2 hr</small></summary><p>Remove film from up to seven windows. Front windshield removal is excluded.</p></details>
+          </div>
+        </div>
+      </section>
+      <section id="visit" aria-labelledby="visitTitle">
+        <div class="wrap visit-grid">
+          <div class="shop-photo">
+            <img src="/tintconnection/assets/shop.webp" alt="Dark SUV beside the Tint Connection sign and rear garage door" loading="lazy" width="1439" height="1093" decoding="async">
+          </div>
+          <div class="visit-info">
+            <p class="kicker">Columbus, OH</p>
+            <h2 id="visitTitle">Visit the shop<span>.</span></h2>
+            <address>643 Harrisburg Pike, Rear Door<br>Columbus, OH 43223</address>
+            <dl>
+              <div><dt>Monday – Friday</dt><dd>9 am – 5 pm</dd></div>
+              <div><dt>Saturday</dt><dd>9 am – 1:30 pm</dd></div>
+              <div><dt>Sunday</dt><dd>Closed</dd></div>
+            </dl>
+            <div class="visit-actions">
+              <a class="btn btn-accent" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tint+Connection%2C+643+Harrisburg+Pike+Rear%2C+Columbus%2C+OH+43223" rel="noopener noreferrer" target="_blank">Get directions</a>
+              <a href="tel:+16147497999" class="link">(614) 749-7999</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <a class="brand" href="#top" aria-label="Tint Connection, back to top"><svg aria-hidden="true"><use href="#slashes"/></svg>Tint Connection</a>
+        <p>Independent homepage concept by Sheraz Ahmed.<br>Illustrative studio images and a retouched shop photo. Booking opens Tint Connection’s Square page.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
