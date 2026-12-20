@@ -15,7 +15,7 @@
 <link rel="icon" href="/autointeriors/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/autointeriors/assets/barlow.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/autointeriors/assets/visor-comparison.webp" as="image">
-<link href="/autointeriors/style.css?v=3" rel="stylesheet">
+<link href="/autointeriors/style.css?v=4" rel="stylesheet">
 <script type="application/ld+json">
 {
  "@context":"https://schema.org",
@@ -27,7 +27,7 @@
  "description":"Car, truck and SUV headliner replacement by appointment. Free estimates using vehicle details and photos."
 }
 </script>
-<script src="/autointeriors/main.js?v=2" defer></script>
+<script src="/autointeriors/main.js?v=4" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +35,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Columbus Auto Interiors by David, home"><svg class="carline" viewBox="0 0 195 30" fill="none" aria-hidden="true"><path d="M2 24c16-3 31-5 47-13C75-3 103-1 122 6c9 3 18 8 27 9 12 1 34 3 44 10-11-3-32-5-48-6C122 17 115 6 91 6 57 4 58 17 2 24Z" fill="currentColor"/><path d="M53 20c22-8 32-9 46-8l15 2M19 27l45-3m56-7 15 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Columbus Auto Interiors</span><i>by David</i></a>
     <nav aria-label="Main navigation" id="site-menu">
-      <button type="button" data-photos aria-haspopup="dialog">Our work</button>
+      <a href="#work">Our work</a>
       <a href="#estimate">Estimates</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -63,13 +63,56 @@
         </div>
         <span class="badge before">Before</span><span class="badge after">After</span>
         <div class="handle" aria-hidden="true"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8.6 7-5 5 5 5m6.8-10 5 5-5 5"/></svg></span></div>
-        <input id="position" type="range" min="0" max="100" step="1" value="50" aria-label="Drag to compare David’s headliner photos, before on the left and after on the right" aria-describedby="guide">
+        <input id="position" type="range" min="0" max="100" step="1" value="50" aria-label="Drag to compare David’s headliner photos, before on the left and after on the right">
       </div>
-      <figcaption>
-        <span id="guide">AI-enhanced photos</span>
-        <button class="expand" type="button" data-photos aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>View originals</button>
-      </figcaption>
     </figure>
+  </section>
+  <section class="work wrap" id="work" aria-labelledby="work-heading">
+    <div class="work-head">
+      <h2 id="work-heading">David’s work</h2>
+      <div class="gallery-controls">
+        <button type="button" class="photo-nav previous" aria-label="Previous photos" aria-controls="gallery"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <button type="button" class="photo-nav next" aria-label="Next photos" aria-controls="gallery"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <ul class="gallery" id="gallery" aria-label="Headliner projects">
+      <li>
+        <a class="project" href="/autointeriors/assets/roof-fabric.png" aria-haspopup="dialog" aria-label="Enlarge photo of loose roof fabric">
+          <span class="thumb roof-fabric"><img width="396" height="393" src="/autointeriors/assets/roof-fabric.png" loading="lazy" decoding="async" alt="Wrinkled fabric above a door before the repair and the smooth fabric afterward."></span>
+          <span class="photo-label"><span>Loose roof fabric</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="/autointeriors/assets/charcoal.png" aria-haspopup="dialog" aria-label="Enlarge photo of charcoal headliner">
+          <span class="thumb charcoal"><img width="732" height="493" src="/autointeriors/assets/charcoal.png" loading="lazy" decoding="async" alt="A charcoal headliner laid out on a bench in David’s workshop."></span>
+          <span class="photo-label"><span>Charcoal headliner</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="/autointeriors/assets/cabin.png" aria-haspopup="dialog" aria-label="Enlarge photo of headliner replacement">
+          <span class="thumb cabin"><img width="548" height="557" src="/autointeriors/assets/cabin.png" loading="lazy" decoding="async" alt="Fabric hanging above a front seat, with the newly fitted headliner shown below."></span>
+          <span class="photo-label"><span>Headliner replacement</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="/autointeriors/assets/mini-cooper.png" aria-haspopup="dialog" aria-label="Enlarge photo of 2014 MINI Cooper">
+          <span class="thumb mini"><img width="531" height="537" src="/autointeriors/assets/mini-cooper.png" loading="lazy" decoding="async" alt="The MINI Cooper, its light headliner before the repair and the dark fabric around its sunroofs afterward."></span>
+          <span class="photo-label"><span>2014 MINI Cooper</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="/autointeriors/assets/preparation.png" aria-haspopup="dialog" aria-label="Enlarge photo of preparing the panel">
+          <span class="thumb prep"><img width="417" height="554" src="/autointeriors/assets/preparation.png" loading="lazy" decoding="async" alt="The headliner panel on a workbench with its fabric removed and a brush ready to clear the old foam."></span>
+          <span class="photo-label"><span>Preparing the panel</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="/autointeriors/assets/sunroof.png" aria-haspopup="dialog" aria-label="Enlarge photo of sunroof surround">
+          <span class="thumb sunroof"><img width="553" height="551" src="/autointeriors/assets/sunroof.png" loading="lazy" decoding="async" alt="Side-by-side views of a stained headliner and the new light fabric fitted around the sunroof opening."></span>
+          <span class="photo-label"><span>Sunroof surround</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+        </a>
+      </li>
+    </ul>
   </section>
   <section id="estimate" class="quote" aria-labelledby="estimate-title">
     <div class="wrap section quote-grid">
@@ -118,22 +161,18 @@
 </main>
 <footer><div class="wrap">
   <div class="contact"><a class="brand" href="#top" aria-label="Columbus Auto Interiors by David, home"><svg class="carline" viewBox="0 0 195 30" fill="none" aria-hidden="true"><path d="M2 24c16-3 31-5 47-13C75-3 103-1 122 6c9 3 18 8 27 9 12 1 34 3 44 10-11-3-32-5-48-6C122 17 115 6 91 6 57 4 58 17 2 24Z" fill="currentColor"/><path d="M53 20c22-8 32-9 46-8l15 2M19 27l45-3m56-7 15 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Columbus Auto Interiors</span><i>by David</i></a><a href="tel:+16149751245">(614) 975-1245</a><a href="mailto:pertosqi@gmail.com">pertosqi@gmail.com</a></div>
-  <p>Independent website concept by Sheraz Ahmed. Photos from <a href="https://nextdoor.com/pages/columbus-auto-interiors-by-david-columbus-oh/" target="_blank" rel="noopener noreferrer">David’s Nextdoor gallery</a>. Contact links reach the shop.</p>
+  <p>Independent website concept by Sheraz Ahmed. Photos from <a href="https://nextdoor.com/pages/columbus-auto-interiors-by-david-columbus-oh/" target="_blank" rel="noopener noreferrer">David’s Nextdoor gallery</a>. The comparison slider uses an AI-assisted restoration. Contact links reach the shop.</p>
 </div></footer>
 <dialog id="viewer" aria-labelledby="photos-title">
   <div class="viewer-top">
-    <h2 id="photos-title">Original photos</h2>
+    <h2 id="photos-title" aria-live="polite"></h2>
     <button type="button" class="dismiss" aria-label="Close photos" autofocus><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5L19 19M19 5L5 19"/></svg></button>
   </div>
-  <div class="photos">
-    <figure>
-      <img src="/autointeriors/assets/visor-original.png" width="477" height="356" loading="lazy" alt="David’s unedited before and after pictures showing the sun visor and the surrounding roof fabric.">
-      <figcaption>Sun visor and headliner</figcaption>
-    </figure>
-    <figure>
-      <img width="548" height="557" src="/autointeriors/assets/cabin.png" loading="lazy" alt="Another car with loose fabric hanging from the roof above, and its fitted headliner below.">
-      <figcaption>Sagging headliner</figcaption>
-    </figure>
+  <div class="photo-full" id="photo-full"><img alt=""></div>
+  <div class="viewer-controls">
+    <button type="button" class="photo-nav previous" aria-label="Previous photo" aria-controls="photo-full"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <span id="photo-number" aria-live="polite"></span>
+    <button type="button" class="photo-nav next" aria-label="Next photo" aria-controls="photo-full"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
   </div>
 </dialog>
 </body></html>

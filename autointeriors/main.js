@@ -62,16 +62,64 @@ range.addEventListener('pointerup',e=>{
   range.releasePointerCapture(e.pointerId); dragging=false;
 });
 range.addEventListener('pointercancel',()=>dragging=false);
-const modal=one('#viewer');
-let opener;
-document.querySelectorAll('[data-photos]').forEach(button=>{
-  button.addEventListener('click',()=>{
-    opener=button.closest('nav') && nav.classList.contains('shown') ? toggle : button;
-    menu(false);
+
+// Scroll real links so the photos are also usable without a script.
+const gallery=one('#gallery'), projects=[...gallery.querySelectorAll('.project')];
+const back=one('.gallery-controls .previous'), forward=one('.gallery-controls .next');
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+function syncGallery(){
+  back.disabled=gallery.scrollLeft<=1;
+  forward.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-1;
+}
+function pageThrough(direction){
+  const step=projects[1].offsetLeft-projects[0].offsetLeft;
+  const visible=Math.round(gallery.clientWidth/step);
+  gallery.scrollBy({left:direction*step*visible,behavior:reduced.matches?'instant':'smooth'});
+}
+back.addEventListener('click',()=>pageThrough(-1));
+forward.addEventListener('click',()=>pageThrough(1));
+gallery.addEventListener('scroll',syncGallery,{passive:true});
+window.addEventListener('resize',syncGallery);
+syncGallery();
+
+const modal=one('#viewer'), full=one('.photo-full img');
+let index=0,opener;
+function showPhoto(n){
+  index=(n+projects.length)%projects.length;
+  const link=projects[index];
+  full.alt=link.querySelector('img').alt;
+  full.src=link.href;
+  one('#photos-title').textContent=link.querySelector('.photo-label').textContent;
+  one('#photo-number').textContent=(index+1)+' of '+projects.length;
+}
+projects.forEach((link,i)=>{
+  link.addEventListener('click',e=>{
+    if(!modal.showModal || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return;
+    e.preventDefault();
+    opener=link;
+    showPhoto(i);
     modal.showModal();
-    modal.scrollTop=0;
   });
 });
+one('.viewer-controls .previous').addEventListener('click',()=>showPhoto(index-1));
+one('.viewer-controls .next').addEventListener('click',()=>showPhoto(index+1));
+modal.addEventListener('keydown',e=>{
+  if(e.key!=='ArrowLeft' && e.key!=='ArrowRight')return;
+  e.preventDefault();
+  showPhoto(index+(e.key==='ArrowLeft'?-1:1));
+});
+const frame=one('.photo-full');
+let touch;
+frame.addEventListener('touchstart',e=>{
+  touch=e.touches.length===1?e.touches[0]:null;
+},{passive:true});
+frame.addEventListener('touchcancel',()=>touch=null);
+frame.addEventListener('touchend',e=>{
+  if(!touch)return;
+  const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;
+  touch=null;
+  if(Math.abs(dx)>45 && Math.abs(dx)>1.4*Math.abs(dy))showPhoto(index+(dx<0?1:-1));
+},{passive:true});
 one('.dismiss').addEventListener('click',()=>modal.close());
 modal.addEventListener('click',e=>{
   if(e.target!==modal)return;
