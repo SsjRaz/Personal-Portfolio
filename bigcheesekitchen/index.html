@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="theme-color" content="#ffc725">
+<title>Big Cheese Kitchen | Grilled Cheese Food Truck in Columbus, OH</title>
+<meta name="description" content="Explore gourmet grilled cheese, loaded tots and sides in Columbus. See Big Cheese Kitchen’s truck schedule or request catering for an event.">
+<meta property="og:title" content="Big Cheese Kitchen | Website concept"><meta property="og:type" content="website">
+<meta property="og:description" content="Explore gourmet grilled cheese, loaded tots and sides in Columbus. See Big Cheese Kitchen’s truck schedule or request catering for an event.">
+<base href="/bigcheesekitchen/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%23ffc725%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%20font-size%3D%2229%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23161510%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preload" href="assets/pull.webp" as="image">
+<link rel="preload" as="font" href="assets/anton-400.woff2" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Title;src:url(assets/anton-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Reading;src:url(assets/dm-sans-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Reading;src:url(assets/dm-sans-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Note;src:url(assets/yellowtail-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#fff;--ink:#131313;--accent:var(--ink);--on:#fff;--curve:5px;--weight:700;--column:74rem;--pale:#f6f5f3}
+html{scroll-behavior:smooth;scroll-padding-top:1.3rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.57 Reading,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3,h4,p,ul,ol,figure,fieldset,dl,dd,blockquote{margin:0}p{text-wrap:pretty}h1,h2,h3,h4{font-family:Title,Georgia,serif;font-weight:400;line-height:1.08}
+p+p{margin-top:1em}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}button{padding:0;background:none;border:0}a,button,summary{touch-action:manipulation}
+a,button{transition:color .18s,background-color .18s,box-shadow .18s,transform .18s}
+:focus-visible{outline:3px solid #1471e0;outline-offset:4px}
+[hidden]{display:none!important}img{display:block;width:100%;height:auto;object-fit:cover}
+svg{vertical-align:middle;flex:none}
+.ico{width:1.2em;height:1.2em}.wrap{width:min(89vw,var(--column));margin-inline:auto}.block{padding-block:clamp(3.4rem,6.1vw,6.25rem)}
+.skip{position:fixed;left:1rem;top:-9rem;z-index:30;padding:.6rem;background:white;color:black}.skip:focus{top:1rem}
+.top{position:relative;z-index:8}.mast,.nav,.logo,.row,.line,.btn,.inline,.foot-row,.foot-links,.controls,.tabs{display:flex;align-items:center}
+.mast{min-height:5.55rem;gap:clamp(1.25rem,3vw,3.4rem)}.logo{margin-right:auto;line-height:1;flex-shrink:0}
+.nav{gap:clamp(1.25rem,2.45vw,2.75rem);font-size:1rem}.nav a{padding:.65rem 0;white-space:nowrap}.nav a:hover,.foot-links a:hover,.plain:hover{text-decoration:underline;text-underline-offset:.26em}
+.mobile{display:none}.line,.foot-row{justify-content:space-between;gap:1.5rem}.row{gap:1rem 1.6rem;flex-wrap:wrap}
+.btn{width:fit-content;display:inline-flex;gap:.65rem;justify-content:center;min-height:3.1rem;padding:.87rem 1.45rem;border-radius:var(--curve);color:var(--on);background:var(--accent);font-weight:var(--weight);font-size:1rem;line-height:1.24;text-align:center}
+.btn:hover{filter:brightness(1.12);transform:translateY(-2px);box-shadow:0 .25rem .6rem #0001}
+.btn:active{transform:translateY(0)}
+.inline{display:inline-flex;min-height:2.75rem;gap:.5rem;font-size:1rem;font-weight:var(--weight);text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px}
+.inline:hover{text-decoration-thickness:2px}
+.tag{font-size:.88rem;line-height:1.45;font-weight:var(--weight);text-transform:uppercase;letter-spacing:.12em}
+.lede{font-size:clamp(1.08rem,1.45vw,1.26rem);max-width:34rem;line-height:1.5}
+.narrow{max-width:39rem}.fine{font-size:.94rem;line-height:1.5}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7.2rem);align-items:center}
+.split>*{min-width:0}
+.foot-row{flex-wrap:wrap;padding-block:2.65rem}.foot-links{gap:1rem 1.8rem;flex-wrap:wrap;font-size:1rem}
+.credits{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start;flex-wrap:wrap;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent);padding-block:1.22rem 1.8rem;font-size:.84rem;line-height:1.55}
+.credits a,.fine a{text-decoration:underline;text-underline-offset:.2em}
+.tabs{flex-wrap:wrap;gap:.6rem 1.8rem}.tabs button{min-height:2.75rem;text-align:left;font-weight:var(--weight);font-size:1rem;border-bottom:2px solid transparent}.tabs button[aria-pressed=true]{border-color:currentColor}
+.tally{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:1px solid color-mix(in srgb,currentColor 23%,transparent);padding:.9rem 0}
+.tally dd{white-space:nowrap;font-weight:var(--weight)}
+details{border-top:1px solid color-mix(in srgb,currentColor 24%,transparent)}
+details:last-child{border-bottom:1px solid color-mix(in srgb,currentColor 24%,transparent)}
+details summary{display:flex;justify-content:space-between;gap:1.2rem;align-items:center;list-style:none;padding-block:1.2rem;font-weight:var(--weight)}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-weight:400;font-size:1.5rem;line-height:1}details[open] summary:after{content:'−'}details p{padding:0 1.6rem 1.3rem 0}
+@media(max-width:950px){.mast{gap:1.25rem;min-height:4.8rem}.nav{display:none}.mobile{display:grid;place-items:center;min-width:2.7rem;min-height:2.75rem;margin-right:-.5rem}.mobile .ico{width:1.65rem;height:1.65rem}.nav.open{display:flex;position:absolute;left:0;right:0;top:100%;background:var(--paper);color:var(--ink);padding:.7rem 5.5vw 1.4rem;box-shadow:0 15px 22px #0002;flex-direction:column;align-items:stretch;gap:0;max-height:70dvh;overflow:auto}.nav.open a{padding:.86rem 0;font-size:1.12rem;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}.mast .btn{min-height:2.72rem;font-size:.96rem;padding:.7rem 1.1rem}}
+@media(max-width:740px){.wrap{width:89vw}.split{grid-template-columns:100%;gap:2rem}.foot-row,.foot-links{align-items:flex-start;flex-direction:column}.foot-row{padding-block:2rem}.foot-links{gap:.85rem}.row{gap:.8rem 1.25rem}.mast{gap:.65rem;min-height:4.55rem}.tabs{gap:.45rem 1.2rem}.btn{padding:.86rem 1.2rem}.credits{gap:.55rem}.tag{font-size:.82rem}.nav.open a{font-size:1rem}}
+@media(max-width:480px){.mast .btn{font-size:.88rem;padding:.68rem .9rem}.mobile{min-width:2.55rem}.mast .btn .ico{display:none}}
+@media(max-width:370px){.mast .btn{font-size:.85rem;padding:.58rem .65rem}.mast{gap:.46rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.composer{min-width:0}.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.15rem}.span{grid-column:1/-1}
+.composer label{display:block;font-size:.96rem;font-weight:var(--weight);min-width:0}.composer label span{font-weight:400}
+.composer input,.composer textarea,.composer select{display:block;width:100%;min-width:0;max-width:100%;padding:.74rem .8rem;margin-top:.36rem;border-radius:4px;border:1px solid #a6a6a6;color:#212127;background:#fff;font-size:1rem;line-height:1.45;font-weight:400;min-height:3.1rem}
+.composer input[type=date]{appearance:none}.composer input::-webkit-date-and-time-value{text-align:left}.composer textarea{resize:vertical}
+.composer select{appearance:none;padding-right:2.2rem;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'%3E%3Cpath d='M4 9l8 8 8-8' stroke='%23222222' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right .9rem center}
+.composer .row,.composer form .btn{margin-top:1.35rem}.composer .fine{margin-top:.8rem}.composer form .btn{width:100%}.composer .edit{margin-top:.5rem}
+.composer ::placeholder{color:#696971;opacity:1}
+@media(max-width:540px){.pair{gap:.9rem;grid-template-columns:100%}.composer .fine{font-size:.89rem}}
+
+:root{--paper:#fffbef;--ink:#201b15;--accent:#201b15;--yellow:#ffc725;--red:#ae2e17;--curve:.22rem;--column:72rem}
+.top{border-bottom:2px solid var(--ink)}
+.mast{min-height:5.6rem}.logo{gap:.7rem;transform:rotate(-3deg);text-transform:uppercase;font:400 1.63rem/1 Title,Impact,sans-serif;letter-spacing:.003em}.logo small{display:block;font:700 .87rem/.99 Reading,sans-serif;letter-spacing:.31em;text-align:center;margin-top:.27rem}.cheese{width:2.86rem}
+.nav{font-weight:700}.mast .btn{background:var(--red)}
+.feature{background:var(--yellow);overflow:hidden}
+.intro{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(2.6rem,4vw,4rem) 0 clamp(3rem,5vw,4.7rem)}
+.headline{position:relative;z-index:1}
+h1,h2,h3{font-family:Title,Impact,sans-serif;text-transform:uppercase}
+h1{font-size:clamp(5.5rem,8vw,7.5rem);letter-spacing:-.022em;line-height:1.02;margin:.24em 0}
+h1 span{color:var(--red)}.tag{letter-spacing:.135em}.lede{max-width:25rem}.row{margin-top:1.9rem}
+.slice{position:relative;display:grid;width:93%;justify-self:end;transform:rotate(3deg);aspect-ratio:.98;background:#fff;border:3px solid var(--ink);box-shadow:7px 7px var(--ink)}
+.slice img{position:absolute;inset:0;height:100%;object-position:53% 54%}
+.sticker{position:absolute;bottom:6%;left:-11%;width:clamp(8rem,11vw,10rem);aspect-ratio:1;display:grid;place-content:center;text-align:center;border:3px solid var(--ink);background:var(--red);color:white;border-radius:50%;transform:rotate(-15deg);font:400 clamp(1.65rem,2.65vw,2.6rem)/.95 Note,cursive;box-shadow:inset 0 0 0 .25rem var(--red),inset 0 0 0 .33rem #ffecb6}
+.checks{height:2.1rem;background:repeating-conic-gradient(var(--ink) 0 25%,var(--paper) 0 50%) 50% 0 / 2.1rem 2.1rem}
+h2{font-size:clamp(2.75rem,5vw,4.7rem);letter-spacing:-.015em}.tabs{margin:1.65rem 0 .6rem;border-bottom:2px solid var(--ink);gap:0 2rem}.tabs button{padding:.75rem 0;border:0;border-bottom:5px solid transparent}.tabs [aria-pressed=true]{color:var(--red)}
+.plates{display:grid;grid-template-columns:1fr 1fr;column-gap:8%}.plates article{padding-block:1.65rem;border-bottom:1px dashed #a49889}.plates h3{font-size:1.55rem;margin-bottom:.48rem}#menu .fine{margin-top:1.6rem}
+.stops{background:var(--ink);color:var(--paper)}.stops .split{gap:6%}.stops img{height:100%;min-height:22rem}.stops .tag{color:var(--yellow)}.stops h2,#catering h2{margin:.3em 0}.stops .btn{background:var(--yellow);color:var(--ink);margin-top:1.6rem}.stops .wrap>div{padding:3rem 0}#catering .tag{color:var(--red)}#catering .inline{margin-top:.95rem}#catering .composer{background:#fff;border:2px solid var(--ink);padding:clamp(1.3rem,3vw,2.5rem);box-shadow:6px 6px var(--yellow)}footer{background:var(--yellow);border-top:2px solid var(--ink)}
+@media(min-width:741px) and (max-width:950px){.slice{aspect-ratio:.8}.sticker{left:-5%;bottom:2%}.headline .lede{max-width:90%}.intro{grid-template-columns:52% 48%}h1{font-size:9vw}.row{gap:1rem}.headline .btn{padding-inline:1rem}#catering{grid-template-columns:42% 1fr;gap:5%}.composer .pair{grid-template-columns:100%}.composer .row{gap:.2rem}}
+@media(max-width:740px){.mast{min-height:4.8rem}.logo{gap:.4rem;font-size:1.32rem}.logo small{font-size:.73rem}.cheese{width:2.12rem}.intro{grid-template-columns:100%;padding-block:2.25rem 2.8rem;gap:2.3rem}.slice{width:93%;margin-right:1%;aspect-ratio:1.45}.slice img{object-position:50% 55%}.sticker{width:6.6rem;left:-8.5%;font-size:1.65rem}h1{font-size:clamp(4.2rem,15.8vw,6.2rem)}h1 br:nth-child(2){display:none}h1 br:nth-child(1){display:none}h1{max-width:95%}h1 br:nth-child(2){display:block}.headline .lede{font-size:1.04rem;max-width:29rem}.headline .row{gap:.6rem 1.1rem;margin-top:1.32rem}.checks{height:1.5rem;background-size:1.5rem 1.5rem}.line{display:block}.line .inline{margin-top:.25rem}.tabs{gap:.2rem 1.2rem;margin-top:.7rem}.plates{grid-template-columns:1fr}.plates article{padding-block:1.2rem}.stops .split{gap:0}.stops img{min-height:0;aspect-ratio:1.56;height:auto}.stops .wrap>div{padding-block:2rem 2.65rem}.stops .wrap{width:100%}.stops .wrap>div{width:89vw;margin:auto}.composer .row{gap:.3rem}.tag{font-size:.81rem}}
+@media(max-width:500px){h1 br:first-child{display:block}.headline h1{line-height:1.03;font-size:clamp(4.3rem,18.2vw,5.15rem)}.headline .tag{font-size:.78rem}.headline .btn,.headline .inline{font-size:.96rem}}@media(max-width:370px){.mast .cheese{display:none}.headline .btn{padding-inline:.76rem}.headline .row{gap:.55rem}}
+</style></head><body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="mast wrap">
+<a class="logo" aria-label="Big Cheese Kitchen home" href="#top"><svg class="cheese" viewBox="0 0 75 58" fill="#ffca24" stroke="#171611" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M5 25 51 4Q67 7 70 22v27L5 54Z"/><path d="m5 25 65-3M54 4Q39 19 70 22" fill="none"/><g fill="#171611" stroke="none"><circle cx="23" cy="40" r="5"/><circle cx="47" cy="32" r="4"/><circle cx="60" cy="43" r="3"/><ellipse cx="42" cy="16" rx="6" ry="2.7"/></g></svg><span>Big Cheese<small>Kitchen</small></span></a>
+<nav id="links" class="nav" aria-label="Main"><a href="#menu">Menu</a>
+<a href="#stops">Find the truck</a>
+<a href="#catering">Catering</a></nav>
+<a href="#catering" class="btn">Book the truck</a>
+<button class="mobile" type="button" aria-controls="links" aria-expanded="false" aria-label="Open menu"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<template id="open-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></template><template id="close-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></template>
+</div></header>
+<main id="main">
+<section class="feature"><div class="wrap intro">
+<div class="headline">
+<p class="tag">Food truck &nbsp; / &nbsp; Columbus, Ohio</p>
+<h1>Gourmet <br>grilled <br>cheese<span>.</span></h1>
+<p class="lede">Sourdough on the grill, cheddar on the melt. Catch the truck at breweries, festivals and private events around Columbus.</p>
+<div class="row"><a href="#menu" class="btn">See the menu</a><a href="#stops" class="inline"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Find the truck</a></div></div>
+<div class="slice"><img width="1100" height="1650" src="assets/pull.webp" alt="Two halves of grilled cheese pulling apart in the sun" fetchpriority="high"><span class="sticker">Hot off<br>the grill</span></div></div></section><div class="checks"></div>
+<section class="block wrap" id="menu"><div class="line"><h2>On the menu</h2><a href="assets/menu.webp" class="inline">Truck menu image</a></div><div data-group><div class="tabs"><button type="button" data-tab aria-pressed="true" aria-controls="panel-cheese-0">Grilled cheese</button><button type="button" data-tab aria-pressed="false" aria-controls="panel-cheese-1">Bowls & dogs</button><button type="button" data-tab aria-pressed="false" aria-controls="panel-cheese-2">Sides & dessert</button></div><div class="panel" data-panel id="panel-cheese-0" ><div class="plates"><article><h3>Classic Grilled Cheese</h3><p>Cheddar and American melted on grilled sourdough.</p></article><article><h3>Steak Grilled Cheese</h3><p>Sliced steak, grilled onions, mushroom sauce, provolone, American and garlic aioli.</p></article><article><h3>Pulled Pork Melt</h3><p>Slow-braised pork, cheddar and BBQ sauce.</p></article><article><h3>Chicken Parm Melt</h3><p>Crispy chicken, pesto, vodka sauce, provolone and shaved Parmesan on artisan bread.</p></article><article><h3>Cuban Grilled Cheese</h3><p>Roasted pork, ham, Swiss, mustard and fried pickles on pressed sourdough.</p></article></div></div><div class="panel" data-panel id="panel-cheese-1" hidden><div class="plates"><article><h3>Chicken Parm Salad</h3><p>Crispy chicken, arugula, romaine, tomatoes, pickled onions and Parmesan with lemon Dijon dressing.</p></article><article><h3>Rice Bowl</h3><p>Jasmine rice, beans, pork, ham, Swiss, fried pickles, pickled onions and sweet plantains.</p></article><article><h3>All Beef Hot Dog</h3><p>On a toasted pretzel bun.</p></article><article><h3>Chili Cheese Dog</h3><p>All beef with chili and cheddar.</p></article></div></div><div class="panel" data-panel id="panel-cheese-2" hidden><div class="plates"><article><h3>Loaded Pork Tots</h3><p>Beer cheese, white cheddar, pulled pork, fried pickles and chipotle aioli.</p></article><article><h3>Loaded Fries</h3><p>Waffle fries with chili and melted cheddar.</p></article><article><h3>Plain Tots</h3><p>Crispy potato bites.</p></article><article><h3>Waffle Fries</h3><p>A side for your sandwich.</p></article><article><h3>New York Cheesecake</h3><p>A classic slice to finish.</p></article></div></div></div><p class="fine">Check the truck for today’s prices and availability.</p></section>
+<section id="stops" class="stops"><div class="wrap split"><img width="940" height="705" src="assets/truck.webp" alt="The Big Cheese Kitchen food truck with its serving window open" loading="lazy" decoding="async"><div><p class="tag">Around Columbus</p><h2>Follow the melt</h2><p>Check StreetFoodFinder for stops and serving times. Look for updates on <a class="plain" href="https://www.instagram.com/bigcheesekitchen/" target="_blank" rel="noopener noreferrer">Instagram</a> before heading out.</p><a href="https://streetfoodfinder.com/BigCheeseKitchen" class="btn" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM3 10h18M8 3v4m8-4v4M8 14h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></svg>View truck schedule</a></div></div></section>
+<section class="block wrap split" id="catering"><div><p class="tag">Private events</p><h2>Bring the truck</h2><p>Planning a team lunch, a brewery night or a party? Share your date, location and guest count to ask about availability and pricing.</p><a href="mailto:bigcheesekitchen@gmail.com" class="inline"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2ZM3 6l9 7 9-7"/></svg>bigcheesekitchen@gmail.com</a></div><div class="composer" data-email="bigcheesekitchen@gmail.com" data-subject="Food truck booking request"><form autocomplete="off">
+<div class="pair"><label>Event date<input type="date" name="Date" required></label><label>Guest count<input type="number" name="Guests" required min="1" max="100000" step="1" placeholder="75" inputmode="numeric"></label><label class="span">Event location<input type="text" name="Location" required maxlength="95" placeholder="Venue, city or ZIP code" pattern=".*\S.*"></label><label class="span">Event details <span>(optional)</span><textarea name="Details" maxlength="450" rows="3" placeholder="Tell us the occasion, serving time and any dietary needs."></textarea></label></div>
+<button type="submit" class="btn">Prepare inquiry</button><p class="fine">Review your message before sending it in your email app.</p>
+</form><div hidden class="prepared"><label>Your message<textarea rows="7" maxlength="1250"></textarea></label><div class="row"><a class="btn email" href="mailto:bigcheesekitchen@gmail.com">Open email app</a><button type="button" class="inline copy" aria-live="polite">Copy message</button></div>
+<p class="fine">Send to <a href="mailto:bigcheesekitchen@gmail.com">bigcheesekitchen@gmail.com</a>. The truck will confirm availability.</p><button class="inline edit" type="button">Edit details</button></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot-row"><a class="logo" aria-label="Big Cheese Kitchen home" href="#top"><svg class="cheese" viewBox="0 0 75 58" fill="#ffca24" stroke="#171611" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true"><path d="M5 25 51 4Q67 7 70 22v27L5 54Z"/><path d="m5 25 65-3M54 4Q39 19 70 22" fill="none"/><g fill="#171611" stroke="none"><circle cx="23" cy="40" r="5"/><circle cx="47" cy="32" r="4"/><circle cx="60" cy="43" r="3"/><ellipse cx="42" cy="16" rx="6" ry="2.7"/></g></svg><span>Big Cheese<small>Kitchen</small></span></a><div class="foot-links"><a href="https://streetfoodfinder.com/BigCheeseKitchen" target="_blank" rel="noopener noreferrer">Truck schedule</a>
+<a href="https://www.instagram.com/bigcheesekitchen/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="mailto:bigcheesekitchen@gmail.com">bigcheesekitchen@gmail.com</a></div></div>
+<div class="credits"><span>Independent website concept by Sheraz Ahmed. Contact links reach the business.</span><span>Truck photo from <a href="https://www.centralohiofoodtrucks.org/member/BigCheeseKitchen" target="_blank" rel="noopener noreferrer">Big Cheese Kitchen</a>. Illustrative sandwich photo by <a href="https://www.pexels.com/photo/close-up-of-a-person-holding-a-cheese-toast-5419207/" target="_blank" rel="noopener noreferrer">Polina Tankilevitch</a>.</span></div></div></footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const nav=$('.nav'), trigger=$('.mobile');
+function menu(flag){nav.classList.toggle('open',flag);trigger.setAttribute('aria-expanded',flag);trigger.setAttribute('aria-label',flag?'Close menu':'Open menu');trigger.innerHTML=flag?document.getElementById('close-icon').innerHTML:document.getElementById('open-icon').innerHTML}
+trigger.addEventListener('click',e=>{e.stopPropagation();menu(!nav.classList.contains('open'));if(!e.detail&&nav.classList.contains('open'))$('a',nav).focus()});
+document.addEventListener('click',e=>{if(!trigger.contains(e.target)&&nav.classList.contains('open'))menu(false)});
+document.addEventListener('focusin',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!trigger.contains(e.target))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);trigger.focus()}});
+matchMedia('(max-width:950px)').addEventListener('change',()=>menu(false));
+$$('[data-group]').forEach(group=>{const buttons=$$('[data-tab]',group),panels=$$('[data-panel]',group);
+buttons.forEach((btn,idx)=>btn.addEventListener('click',()=>{buttons.forEach((b,n)=>b.setAttribute('aria-pressed',n===idx));panels.forEach((p,n)=>p.hidden=n!==idx)}))});
+
+const compose=$('.composer'),form=$('form',compose),prepared=$('.prepared',compose),message=$('textarea',prepared),copy=$('.copy',compose);
+const eventDate=$('input[type=date]',form);
+if(eventDate){const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()).map(p=>[p.type,p.value]));eventDate.min=parts.year+'-'+parts.month+'-'+parts.day}
+function syncMail(){copy.textContent='Copy message';$('.email',compose).href='mailto:'+compose.dataset.email+'?subject='+encodeURIComponent(compose.dataset.subject)+'&body='+encodeURIComponent(message.value)}
+function step(review){form.hidden=review;prepared.hidden=!review;(review?message:form.elements[0]).focus({preventScroll:true});const rect=compose.getBoundingClientRect();if(rect.top<0||rect.bottom>innerHeight)compose.scrollIntoView({block:'start'})}
+form.addEventListener('submit',e=>{e.preventDefault();const data=[...new FormData(form)].filter(([,v])=>v.trim()).map(([key,v])=>key+': '+v.trim());
+message.value=(eventDate?'Hi, would your food truck be available for this event?':'Hi, could I get an estimate or arrange a time to bring in my vehicle?')+'\n\n'+data.join('\n')+'\n\nThank you!';syncMail();step(true)});
+$('.edit',compose).onclick=()=>step(false);
+message.addEventListener('input',syncMail);
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(message.value);copy.textContent='Copied'}catch{message.focus();message.select();copy.textContent='Select Copy on your device'}};
+
+</script>
+</body></html>

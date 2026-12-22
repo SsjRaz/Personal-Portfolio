@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="theme-color" content="#123f40">
+<title>The Burrito Bus | Food Truck &amp; Catering in Columbus, Ohio</title>
+<meta name="description" content="Find The Burrito Bus in Columbus, explore tacos, burritos and bowls, and check availability for office lunches or private events.">
+<meta property="og:title" content="The Burrito Bus | Website concept"><meta property="og:type" content="website">
+<meta property="og:description" content="Find The Burrito Bus in Columbus, explore tacos, burritos and bowls, and check availability for office lunches or private events.">
+<base href="/burritobus/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%23123f40%22%2F%3E%3Ctext%20x%3D%2224%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%20font-size%3D%2229%22%20font-family%3D%22Georgia%2Cserif%22%20fill%3D%22%23ffca4a%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preload" href="assets/bus.webp" as="image">
+<link rel="preload" as="font" href="assets/bowlby-one-sc-400.woff2" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Title;src:url(assets/bowlby-one-sc-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Reading;src:url(assets/outfit-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Reading;src:url(assets/outfit-600.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:Note;src:url(assets/yellowtail-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#fff;--ink:#131313;--accent:var(--ink);--on:#fff;--curve:5px;--weight:700;--column:74rem;--pale:#f6f5f3}
+html{scroll-behavior:smooth;scroll-padding-top:1.3rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.57 Reading,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3,h4,p,ul,ol,figure,fieldset,dl,dd,blockquote{margin:0}p{text-wrap:pretty}h1,h2,h3,h4{font-family:Title,Georgia,serif;font-weight:400;line-height:1.08}
+p+p{margin-top:1em}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}button{padding:0;background:none;border:0}a,button,summary{touch-action:manipulation}
+a,button{transition:color .18s,background-color .18s,box-shadow .18s,transform .18s}
+:focus-visible{outline:3px solid #1471e0;outline-offset:4px}
+[hidden]{display:none!important}img{display:block;width:100%;height:auto;object-fit:cover}
+svg{vertical-align:middle;flex:none}
+.ico{width:1.2em;height:1.2em}.wrap{width:min(89vw,var(--column));margin-inline:auto}.block{padding-block:clamp(3.4rem,6.1vw,6.25rem)}
+.skip{position:fixed;left:1rem;top:-9rem;z-index:30;padding:.6rem;background:white;color:black}.skip:focus{top:1rem}
+.top{position:relative;z-index:8}.mast,.nav,.logo,.row,.line,.btn,.inline,.foot-row,.foot-links,.controls,.tabs{display:flex;align-items:center}
+.mast{min-height:5.55rem;gap:clamp(1.25rem,3vw,3.4rem)}.logo{margin-right:auto;line-height:1;flex-shrink:0}
+.nav{gap:clamp(1.25rem,2.45vw,2.75rem);font-size:1rem}.nav a{padding:.65rem 0;white-space:nowrap}.nav a:hover,.foot-links a:hover,.plain:hover{text-decoration:underline;text-underline-offset:.26em}
+.mobile{display:none}.line,.foot-row{justify-content:space-between;gap:1.5rem}.row{gap:1rem 1.6rem;flex-wrap:wrap}
+.btn{width:fit-content;display:inline-flex;gap:.65rem;justify-content:center;min-height:3.1rem;padding:.87rem 1.45rem;border-radius:var(--curve);color:var(--on);background:var(--accent);font-weight:var(--weight);font-size:1rem;line-height:1.24;text-align:center}
+.btn:hover{filter:brightness(1.12);transform:translateY(-2px);box-shadow:0 .25rem .6rem #0001}
+.btn:active{transform:translateY(0)}
+.inline{display:inline-flex;min-height:2.75rem;gap:.5rem;font-size:1rem;font-weight:var(--weight);text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px}
+.inline:hover{text-decoration-thickness:2px}
+.tag{font-size:.88rem;line-height:1.45;font-weight:var(--weight);text-transform:uppercase;letter-spacing:.12em}
+.lede{font-size:clamp(1.08rem,1.45vw,1.26rem);max-width:34rem;line-height:1.5}
+.narrow{max-width:39rem}.fine{font-size:.94rem;line-height:1.5}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7.2rem);align-items:center}
+.split>*{min-width:0}
+.foot-row{flex-wrap:wrap;padding-block:2.65rem}.foot-links{gap:1rem 1.8rem;flex-wrap:wrap;font-size:1rem}
+.credits{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start;flex-wrap:wrap;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent);padding-block:1.22rem 1.8rem;font-size:.84rem;line-height:1.55}
+.credits a,.fine a{text-decoration:underline;text-underline-offset:.2em}
+.tabs{flex-wrap:wrap;gap:.6rem 1.8rem}.tabs button{min-height:2.75rem;text-align:left;font-weight:var(--weight);font-size:1rem;border-bottom:2px solid transparent}.tabs button[aria-pressed=true]{border-color:currentColor}
+.tally{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:1px solid color-mix(in srgb,currentColor 23%,transparent);padding:.9rem 0}
+.tally dd{white-space:nowrap;font-weight:var(--weight)}
+details{border-top:1px solid color-mix(in srgb,currentColor 24%,transparent)}
+details:last-child{border-bottom:1px solid color-mix(in srgb,currentColor 24%,transparent)}
+details summary{display:flex;justify-content:space-between;gap:1.2rem;align-items:center;list-style:none;padding-block:1.2rem;font-weight:var(--weight)}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-weight:400;font-size:1.5rem;line-height:1}details[open] summary:after{content:'−'}details p{padding:0 1.6rem 1.3rem 0}
+@media(max-width:950px){.mast{gap:1.25rem;min-height:4.8rem}.nav{display:none}.mobile{display:grid;place-items:center;min-width:2.7rem;min-height:2.75rem;margin-right:-.5rem}.mobile .ico{width:1.65rem;height:1.65rem}.nav.open{display:flex;position:absolute;left:0;right:0;top:100%;background:var(--paper);color:var(--ink);padding:.7rem 5.5vw 1.4rem;box-shadow:0 15px 22px #0002;flex-direction:column;align-items:stretch;gap:0;max-height:70dvh;overflow:auto}.nav.open a{padding:.86rem 0;font-size:1.12rem;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}.mast .btn{min-height:2.72rem;font-size:.96rem;padding:.7rem 1.1rem}}
+@media(max-width:740px){.wrap{width:89vw}.split{grid-template-columns:100%;gap:2rem}.foot-row,.foot-links{align-items:flex-start;flex-direction:column}.foot-row{padding-block:2rem}.foot-links{gap:.85rem}.row{gap:.8rem 1.25rem}.mast{gap:.65rem;min-height:4.55rem}.tabs{gap:.45rem 1.2rem}.btn{padding:.86rem 1.2rem}.credits{gap:.55rem}.tag{font-size:.82rem}.nav.open a{font-size:1rem}}
+@media(max-width:480px){.mast .btn{font-size:.88rem;padding:.68rem .9rem}.mobile{min-width:2.55rem}.mast .btn .ico{display:none}}
+@media(max-width:370px){.mast .btn{font-size:.85rem;padding:.58rem .65rem}.mast{gap:.46rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.composer{min-width:0}.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.15rem}.span{grid-column:1/-1}
+.composer label{display:block;font-size:.96rem;font-weight:var(--weight);min-width:0}.composer label span{font-weight:400}
+.composer input,.composer textarea,.composer select{display:block;width:100%;min-width:0;max-width:100%;padding:.74rem .8rem;margin-top:.36rem;border-radius:4px;border:1px solid #a6a6a6;color:#212127;background:#fff;font-size:1rem;line-height:1.45;font-weight:400;min-height:3.1rem}
+.composer input[type=date]{appearance:none}.composer input::-webkit-date-and-time-value{text-align:left}.composer textarea{resize:vertical}
+.composer select{appearance:none;padding-right:2.2rem;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'%3E%3Cpath d='M4 9l8 8 8-8' stroke='%23222222' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right .9rem center}
+.composer .row,.composer form .btn{margin-top:1.35rem}.composer .fine{margin-top:.8rem}.composer form .btn{width:100%}.composer .edit{margin-top:.5rem}
+.composer ::placeholder{color:#696971;opacity:1}
+@media(max-width:540px){.pair{gap:.9rem;grid-template-columns:100%}.composer .fine{font-size:.89rem}}
+
+:root{--weight:600;--paper:#fff8e9;--ink:#123f40;--accent:#a6321e;--curve:2rem;--gold:#ffca4a;--column:70rem}
+.mast{min-height:5.1rem}.logo{gap:.65rem}.logo span{font:400 1.98rem/1 Note,cursive;white-space:nowrap}.logo svg{width:3.25rem}.nav{font-weight:600}
+.mast .btn{background:var(--ink)}.mast .btn:hover{background:#205d59}
+.intro{background:linear-gradient(0deg,var(--paper) 0 12%,var(--ink) 12%);text-align:center;color:var(--paper);padding-top:clamp(2.75rem,4vw,4.4rem)}
+.intro .tag{display:flex;align-items:center;justify-content:center;gap:1.05rem;color:var(--gold);letter-spacing:.24em}
+.intro .tag:before,.intro .tag:after{content:'';width:3.4rem;height:6px;border-block:1px solid currentColor}
+h1,h2{font-family:Title,Impact,sans-serif;font-weight:400;line-height:1.04;letter-spacing:-.036em}
+h1{font-size:clamp(4.3rem,8vw,7.15rem);margin:.14em 0 .15em;color:var(--gold);text-shadow:0 4px #a63b24}
+h1 em{font:400 .78em/1 Note,cursive;display:inline-block;transform:rotate(-10deg) translateY(-.13em);letter-spacing:-.025em;color:var(--paper);text-shadow:none}.lede{margin:0 auto;max-width:37rem}
+.intro .row{justify-content:center;margin:1.65rem auto 2.45rem;gap:1.1rem}.intro .btn{background:var(--gold);color:var(--ink);border:2px solid var(--gold)}.intro .outline{background:transparent;border-color:var(--paper);color:var(--paper)}
+.hero{padding:.45rem;background:var(--paper);border-radius:1.25rem;box-shadow:0 5px 0 var(--ink);position:relative}.hero img{aspect-ratio:2.85;object-position:50% 56%;border-radius:.82rem}
+h2{font-size:clamp(2.4rem,4.4vw,4rem)}.menu-head{text-align:center}.menu-head p{margin:1rem auto 0}
+.meals{display:grid;grid-template-columns:1fr 1fr;gap:0 7%;margin:2.35rem 0 1.6rem}.meals article{border-top:1px solid #1343445e;padding:1.45rem 0}
+.meals strong,h3{font:600 1.35rem/1.4 Reading,Arial,sans-serif;letter-spacing:-.02em}.meals strong{color:var(--accent)}.meals p{font-size:1.02rem;max-width:27rem;margin-top:.45rem}.faqs{margin-bottom:1rem}.faqs summary{font-size:1.22rem}
+.stops{background:var(--gold);padding-block:clamp(3rem,5vw,4.6rem)}.stops img,#about img{border-radius:.75rem;aspect-ratio:1.5}
+.stops img{transform:rotate(-3deg);border:.4rem solid var(--paper);box-shadow:-.25rem .32rem 0 var(--ink)}
+.tag+h2{margin-top:.32em}h2+p{margin:1.25rem 0 .5rem}.stops .btn{margin-top:1.65rem;background:var(--ink)}.stops .plain{text-decoration:underline}
+#about .inline,#catering .inline{margin-top:.85rem}#catering{background:#fce6cf}.composer{background:var(--paper);border:2px solid var(--ink);border-radius:.75rem;padding:clamp(1.36rem,2.65vw,2.5rem);box-shadow:5px 5px 0 var(--ink)}
+footer{background:var(--ink);color:var(--paper)}
+@media(max-width:960px){#catering .wrap{grid-template-columns:.8fr 1.2fr;gap:5%}.pair{grid-template-columns:100%}.hero img{aspect-ratio:2.35}.mast{min-height:4.8rem}}
+@media(max-width:740px){.logo span{font-size:1.7rem}.logo svg{width:2.3rem}.logo{gap:.47rem}.mast .btn{font-size:.94rem}.intro{padding-top:2.35rem}h1{font-size:clamp(3.9rem,12.5vw,5rem);margin:.32em auto;line-height:.98;max-width:23rem}h1 em{display:block;line-height:.92;margin:0 auto .16em;font-size:.73em}.hero img{aspect-ratio:1.6}.hero{padding:.29rem;box-shadow:0 3px 0 var(--ink);border-radius:1rem}.intro .row{margin:1.42rem 0 2rem;gap:.8rem}.intro .btn{padding:.74rem 1.16rem;font-size:.98rem}#catering .wrap,.meals{grid-template-columns:100%;gap:2rem}.meals{gap:0;margin-bottom:0}.meals h3,.meals strong{font-size:1.26rem}.stops .split{gap:2.45rem}.menu-head{text-align:left}.stops img{width:95%;margin:auto}.stops h2,#catering h2{margin-top:.38em}#about br{display:none}.composer .row{gap:.4rem}}
+@media(max-width:485px){.mast .logo span{font-size:1.43rem}.mast .logo svg{width:2.12rem}.mast .btn{font-size:.88rem;padding-inline:.82rem}.intro .tag{font-size:.8rem}.intro .tag:before,.intro .tag:after{width:1.7rem}}
+@media(max-width:389px){.mast .logo svg,.intro .btn .ico{display:none}.intro .btn{padding-inline:1rem}.intro .row{gap:.64rem}.intro .btn{font-size:.92rem}h1{font-size:3.43rem}.mast .logo span{font-size:1.36rem}}
+</style></head><body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="mast wrap">
+<a class="logo" aria-label="The Burrito Bus home" href="#top"><svg width="75" height="48" viewBox="0 0 82 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 39V12q0-8 8-8h45q7 0 11 10l7 11v14h-5M56 39H30M4 39h11M3 34h12m54 0h9M5 27h70M53 6v20M10 10h13v11H10zm20 0h16v11H30zm29 0h5l6 11H59z"/><circle cx="22" cy="39" r="7" fill="#fbd15d"/><circle cx="63" cy="39" r="7" fill="#fbd15d"/><path d="M22 39h.1M63 39h.1"/></svg><span>The Burrito Bus</span></a>
+<nav id="links" class="nav" aria-label="Main"><a href="#menu">Menu</a>
+<a href="#stops">Find us</a>
+<a href="#about">Our story</a>
+<a href="#catering">Catering</a></nav>
+<a href="#catering" class="btn">Book the bus</a>
+<button class="mobile" type="button" aria-controls="links" aria-expanded="false" aria-label="Open menu"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<template id="open-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></template><template id="close-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></template>
+</div></header>
+<main id="main">
+<section class="intro"><div class="wrap"><p class="tag">Columbus, Ohio</p><h1><em>The</em> Burrito Bus</h1><p class="lede">Made-to-order burritos, bowls and tacos. On the road for lunch stops, office parties and festivals around Columbus.</p><div class="row"><a href="#stops" class="btn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Find the bus</a><a href="#menu" class="btn outline">See the menu</a></div>
+<div class="hero"><img width="1520" height="1013" src="assets/bus.webp" alt="The yellow Burrito Bus serving lunch in Columbus" fetchpriority="high"></div></div></section>
+<section id="menu"><div class="wrap block"><div class="menu-head"><h2>On the menu</h2><p>Build your order at the window. Ask about vegetarian and vegan options.</p></div>
+<div class="meals"><article><div class="line"><h3>Hot Mama Burrito</h3><strong>$12</strong></div><p>A warm flour tortilla with your choice of filling and toppings.</p></article><article><div class="line"><h3>Hot Mama Bowl</h3><strong>$12</strong></div><p>Choose your protein and toppings, served in a bowl.</p></article><article><div class="line"><h3>Rockin’ Tacos</h3><strong>$6</strong></div><p>Make them your own with soft corn or flour tortillas.</p></article><article><div class="line"><h3>Nachos Gringos</h3><strong>$12</strong></div><p>Tortilla chips with fire-roasted queso and toppings.</p></article><article><div class="line"><h3>Papa’s Salad Bowl</h3><strong>$12</strong></div><p>Chopped romaine, your choice of protein and toppings.</p></article><article><div class="line"><h3>Pita Caliente</h3><strong>$12</strong></div><p>Grilled pita wrapped around your favorite fillings.</p></article></div>
+<div class="faqs"><details><summary>Sides & drinks</summary><p>Chips &amp; salsa $4 &nbsp;·&nbsp; Chips &amp; guacamole $6 &nbsp;·&nbsp; Chips &amp; fire-roasted queso $6<br>Soda $2 &nbsp;·&nbsp; Orange Jarritos $2 &nbsp;·&nbsp; Water $1</p></details></div>
+<p class="fine">Prices and daily selections may vary. <a href="https://www.centralohiofoodtrucks.org/member/TheBurritoBus" target="_blank" rel="noopener noreferrer">See the truck’s listing</a></p></div></section>
+<section class="stops" id="stops"><div class="wrap split"><div><img width="720" height="540" src="assets/event.webp" alt="The Burrito Bus parked under the trees at an outdoor event" loading="lazy" decoding="async"></div><div><p class="tag">StreetFoodFinder</p><h2>Where’s the bus?</h2><p>Check upcoming stops, street addresses and serving times on the truck’s schedule. For last-minute changes, check <a href="https://www.instagram.com/theburritobus/" class="plain" target="_blank" rel="noopener noreferrer">Instagram</a>.</p><a href="https://streetfoodfinder.com/TheBurritoBus" class="btn" target="_blank" rel="noopener noreferrer"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM3 10h18M8 3v4m8-4v4M8 14h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></svg>Truck schedule</a></div></div></section>
+<section class="wrap split block" id="about"><div><h2>From stand <br>to bus</h2><p>The Burrito Bus started serving at festivals in 2002. In 2006, the team took the kitchen on the road. Today you can find the yellow truck serving lunch across Columbus.</p><a href="#catering" class="inline">Ask about a stop at your office</a></div><img width="750" height="560" src="assets/logo.webp" alt="Close-up of The Burrito Bus logo on the yellow truck" loading="lazy" decoding="async"></section>
+<section id="catering"><div class="wrap block split"><div><div class="tag">Catering &amp; office lunches</div><h2>Book the bus</h2><p>Have a parking spot and a hungry crowd? Tell the crew where to park, when to serve and how many people to expect.</p><a href="mailto:burritobus@gmail.com" class="inline"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2ZM3 6l9 7 9-7"/></svg>burritobus@gmail.com</a></div><div class="composer" data-email="burritobus@gmail.com" data-subject="Food truck booking request"><form autocomplete="off">
+<div class="pair"><label>Event date<input type="date" name="Date" required></label><label>Guest count<input type="number" name="Guests" required min="1" max="100000" step="1" placeholder="75" inputmode="numeric"></label><label class="span">Event location<input type="text" name="Location" required maxlength="95" placeholder="Venue, city or ZIP code" pattern=".*\S.*"></label><label class="span">Event details <span>(optional)</span><textarea name="Details" maxlength="450" rows="3" placeholder="Tell us the occasion, serving time and any dietary needs."></textarea></label></div>
+<button type="submit" class="btn">Prepare inquiry</button><p class="fine">Review your message before sending it in your email app.</p>
+</form><div hidden class="prepared"><label>Your message<textarea rows="7" maxlength="1250"></textarea></label><div class="row"><a class="btn email" href="mailto:burritobus@gmail.com">Open email app</a><button type="button" class="inline copy" aria-live="polite">Copy message</button></div>
+<p class="fine">Send to <a href="mailto:burritobus@gmail.com">burritobus@gmail.com</a>. The truck will confirm availability.</p><button class="inline edit" type="button">Edit details</button></div></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot-row"><a class="logo" aria-label="The Burrito Bus home" href="#top"><svg width="75" height="48" viewBox="0 0 82 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 39V12q0-8 8-8h45q7 0 11 10l7 11v14h-5M56 39H30M4 39h11M3 34h12m54 0h9M5 27h70M53 6v20M10 10h13v11H10zm20 0h16v11H30zm29 0h5l6 11H59z"/><circle cx="22" cy="39" r="7" fill="#fbd15d"/><circle cx="63" cy="39" r="7" fill="#fbd15d"/><path d="M22 39h.1M63 39h.1"/></svg><span>The Burrito Bus</span></a><div class="foot-links"><a href="https://streetfoodfinder.com/TheBurritoBus" target="_blank" rel="noopener noreferrer">Schedule</a>
+<a href="https://www.instagram.com/theburritobus/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="mailto:burritobus@gmail.com">burritobus@gmail.com</a>
+<a href="tel:+17409751292">(740) 975-1292</a></div></div>
+<div class="credits"><span>Independent website concept by Sheraz Ahmed. Contact links reach the business.</span><span>Truck photos from The Burrito Bus and <a href="https://www.centralohiofoodtrucks.org/member/TheBurritoBus" target="_blank" rel="noopener noreferrer">COFTA</a>.</span></div></div></footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const nav=$('.nav'), trigger=$('.mobile');
+function menu(flag){nav.classList.toggle('open',flag);trigger.setAttribute('aria-expanded',flag);trigger.setAttribute('aria-label',flag?'Close menu':'Open menu');trigger.innerHTML=flag?document.getElementById('close-icon').innerHTML:document.getElementById('open-icon').innerHTML}
+trigger.addEventListener('click',e=>{e.stopPropagation();menu(!nav.classList.contains('open'));if(!e.detail&&nav.classList.contains('open'))$('a',nav).focus()});
+document.addEventListener('click',e=>{if(!trigger.contains(e.target)&&nav.classList.contains('open'))menu(false)});
+document.addEventListener('focusin',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!trigger.contains(e.target))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);trigger.focus()}});
+matchMedia('(max-width:950px)').addEventListener('change',()=>menu(false));
+$$('[data-group]').forEach(group=>{const buttons=$$('[data-tab]',group),panels=$$('[data-panel]',group);
+buttons.forEach((btn,idx)=>btn.addEventListener('click',()=>{buttons.forEach((b,n)=>b.setAttribute('aria-pressed',n===idx));panels.forEach((p,n)=>p.hidden=n!==idx)}))});
+
+const compose=$('.composer'),form=$('form',compose),prepared=$('.prepared',compose),message=$('textarea',prepared),copy=$('.copy',compose);
+const eventDate=$('input[type=date]',form);
+if(eventDate){const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()).map(p=>[p.type,p.value]));eventDate.min=parts.year+'-'+parts.month+'-'+parts.day}
+function syncMail(){copy.textContent='Copy message';$('.email',compose).href='mailto:'+compose.dataset.email+'?subject='+encodeURIComponent(compose.dataset.subject)+'&body='+encodeURIComponent(message.value)}
+function step(review){form.hidden=review;prepared.hidden=!review;(review?message:form.elements[0]).focus({preventScroll:true});const rect=compose.getBoundingClientRect();if(rect.top<0||rect.bottom>innerHeight)compose.scrollIntoView({block:'start'})}
+form.addEventListener('submit',e=>{e.preventDefault();const data=[...new FormData(form)].filter(([,v])=>v.trim()).map(([key,v])=>key+': '+v.trim());
+message.value=(eventDate?'Hi, would your food truck be available for this event?':'Hi, could I get an estimate or arrange a time to bring in my vehicle?')+'\n\n'+data.join('\n')+'\n\nThank you!';syncMail();step(true)});
+$('.edit',compose).onclick=()=>step(false);
+message.addEventListener('input',syncMail);
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(message.value);copy.textContent='Copied'}catch{message.focus();message.select();copy.textContent='Select Copy on your device'}};
+
+</script>
+</body></html>
